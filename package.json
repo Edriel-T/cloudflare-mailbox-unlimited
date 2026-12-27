@@ -1,0 +1,33 @@
+{
+  "name": "mailbox-unlimited",
+  "private": true,
+  "license": "MIT",
+  "description": "Open-source multi-domain webmail on Cloudflare Pages, Email Routing, D1 and KV",
+  "version": "1.3.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "check": "tsc -b && vite build && wrangler deploy --dry-run --config wrangler.email.jsonc --outdir .wrangler-check",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name mailbox-unlimited --branch main",
+    "deploy:email": "wrangler deploy --config wrangler.email.jsonc",
+    "db:local": "wrangler d1 migrations apply mailbox-unlimited --local",
+    "db:remote": "wrangler d1 migrations apply mailbox-unlimited --remote",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.1.0",
+    "lucide-react": "1.34.0",
+    "postal-mime": "3.0.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "vite": "8.2.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20260826.1",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "typescript": "7.0.2",
+    "wrangler": "4.126.0"
+  }
+}

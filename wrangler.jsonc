@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mailbox-unlimited",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [{ "binding": "DB", "database_name": "mailbox-unlimited", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID", "migrations_dir": "migrations" }],
+  "kv_namespaces": [{ "binding": "ATTACHMENTS", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }],
+  "vars": { "APP_NAME": "Mailbox", "PRIMARY_DOMAIN": "example.com", "CF_ACCOUNT_ID": "REPLACE_WITH_YOUR_ACCOUNT_ID", "EMAIL_WORKER_NAME": "mailbox-unlimited-inbound" }
+}
