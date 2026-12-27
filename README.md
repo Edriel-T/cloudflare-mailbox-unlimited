@@ -4,6 +4,10 @@ An open-source, multi-domain webmail app that runs entirely on Cloudflare. It re
 
 Free to use, modify and redistribute under the [MIT License](LICENSE). Contributions are welcome.
 
+![Mailbox Unlimited inbox showing demo messages with numbered pages](docs/screenshot.png)
+
+*The inbox with demo data: 12 messages per page, domain workspaces and a mailbox picker.*
+
 ## Features
 
 - Inbox, Sent, Starred, Spam and Trash, with bulk actions, attachments, reply and forward
